@@ -12,13 +12,16 @@
 
 ## logo 與字型
 
-- 雲朵加深藍字為主要 logo，放在白底或淡底上，不改色、不變形；空間小時單用雲朵。
+- 雲朵加深藍字為主要 logo。
+- 版面窄、字會太小時用漸層 W 版，例如簡報右上角；小圖示單用雲朵。
+- 下表都是正式 logo，放在白底或淡底上，不改色、不變形。
 
 | 檔案                                                  | 用途                       |
 | ----------------------------------------------------- | -------------------------- |
 | [logo-horizontal.png](logo/logo-horizontal.png)       | 主要 logo，橫式            |
 | [logo-stacked.png](logo/logo-stacked.png)             | 直式，用在方形或較高的版面 |
 | [logo-horizontal-zh.png](logo/logo-horizontal-zh.png) | 中文版，橫式               |
+| [logo-wordmark.png](logo/logo-wordmark.png)           | 漸層 W 版，用在窄的版面    |
 | [cloud.png](logo/cloud.png)                           | 只有雲朵，用在小圖示       |
 
 - 簡報、文件、系統畫面用微軟正黑體；官網與名片用 Noto Sans TC（思源黑體）。
